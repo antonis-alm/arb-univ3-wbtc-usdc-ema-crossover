@@ -1,0 +1,10 @@
+[project]
+name = "arb_univ3_wbtc_usdc_ema_crossover"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "almanak>=2.15.1rc11",
+]
+
+[tool.almanak.run]
+interval = 60
